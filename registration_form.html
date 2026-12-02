@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+</head>
+<body>
+
+    <h2>Account Registration</h2>
+    
+    <!-- The form element contains all input fields -->
+    <form action="/submit_registration" method="POST">
+        
+        <!-- Full Name Field -->
+        <div>
+            <label for="fullname">Full Name:</label>
+            <input type="text" id="fullname" name="full name" placeholder="danish" required>
+        </div>
+        <br>
+
+        <!-- Email Field -->
+        <div>
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" placeholder="example@mail.com" required>
+        </div>
+        <br>
+
+        <!-- Password Field -->
+        <div>
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" minlength="8" required>
+        </div>
+        <br>
+
+        <!-- Gender Selection (Radio Buttons) -->
+        <div>
+            <label>Gender:</label>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label>
+            
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label>
+        </div>
+        <br>
+
+        <!-- Country Selection (Dropdown) -->
+        <div>
+            <label for="state">state:</label>
+            <select id="state" name="state">
+                <option value="bti">bathinda</option>
+                <option value="pat">patiala</option>
+                <option value="chd">Chandigarh</option>
+                <option value="amb">ambala</option>
+            </select>
+        </div>
+        <br>
+
+        <!-- Terms and Conditions Checkbox -->
+        <div>
+            <input type="checkbox" id="terms" name="terms" required>
+            <label for="terms">I agree to the terms and conditions</label>
+        </div>
+        <br>
+
+        <!-- Submit Button -->
+        <div>
+            <button type="submit">Register</button>
+        </div>
+
+    </form>
+
+</body>
+</html>
