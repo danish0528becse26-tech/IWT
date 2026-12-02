@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Registration with Validation</title>
+</head>
+<body>
+  <h1>Student Registration (with Validation)</h1>
+  <form action="#" method="post">
+ 
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" required
+           minlength="3" maxlength="30" placeholder="Enter full name"><br><br>
+ 
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required
+           placeholder="abc@example.com"><br><br>
+ 
+    <label for="phone">Mobile (10 digits):</label>
+    <input type="tel" id="phone" name="phone" required
+           pattern="[6-9][0-9]{9}"
+           title="Enter a valid 10 digit mobile number"><br><br>
+ 
+    <label for="roll">Roll No (10 digits):</label>
+    <input type="text" id="roll" name="roll" required
+           pattern="[0-9]{10}" maxlength="10"><br><br>
+ 
+    <label for="age">Age (17 - 30):</label>
+    <input type="number" id="age" name="age" min="17" max="30" required><br><br>
+ 
+    <label for="dob">Date of Birth:</label>
+    <input type="date" id="dob" name="dob" min="1995-01-01"
+           max="2010-12-31" required><br><br>
+ 
+    <label for="pass">Password (min 8 chars):</label>
+    <input type="password" id="pass" name="pass" required minlength="8"
+           pattern="(?=.*[0-9])(?=.*[A-Za-z]).{8,}"
+           title="At least 8 characters with a letter and a number"><br><br>
+ 
+    <input type="checkbox" id="agree" required>
+    <label for="agree">I agree to the terms and conditions</label><br><br>
+ 
+    <button type="submit">Submit</button>
+    <button type="reset">Reset</button>
+  </form>
+</body>
+</html>
