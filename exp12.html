@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Profile</title>
+  <style>
+    /* Universal selector */
+    * { box-sizing: border-box; }
+ 
+    /* Element selectors */
+    body { font-family: Arial, sans-serif; background: #f4f4f4; margin: 20px; }
+    h1 { text-align: center; color: #b71c1c; }
+ 
+    /* ID selector */
+    #profile { max-width: 700px; margin: auto; background: #fff;
+               padding: 20px; border: 2px solid #b71c1c; border-radius: 8px; }
+ 
+    /* Class selector */
+    .heading { color: #0d47a1; border-bottom: 1px solid #0d47a1; }
+ 
+    /* Group selector */
+    th, td { border: 1px solid #555; padding: 8px; text-align: left; }
+ 
+    /* Descendant selector */
+    #profile table { width: 100%; border-collapse: collapse; }
+ 
+    /* Child selector */
+    ul > li { color: #2e7d32; }
+ 
+    /* Attribute selector */
+    a[target="_blank"] { font-weight: bold; }
+ 
+    /* Pseudo-class selectors */
+    tr:nth-child(even) { background: #eee; }
+    a:hover { color: #b71c1c; }
+  </style>
+</head>
+<body>
+  <div id="profile">
+    <h1>Student Profile</h1>
+ 
+    <h2 class="heading">Personal Details</h2>
+    <table>
+      <tr><th>Name</th><td>Danish Garg</td></tr>
+      <tr><th>Roll No</th><td>2610990528</td></tr>
+      <tr><th>Course</th><td>B.E. CSE, 1st Semester</td></tr>
+      <tr><th>Group</th><td>15(B)</td></tr>
+    </table>
+ 
+    <h2 class="heading">Skills</h2>
+    <ul>
+      <li>HTML5</li>
+      <li>CSS3</li>
+      <li>C Programming</li>
+    </ul>
+ 
+    <p><a href="https://www.chitkara.edu.in" target="_blank">
+      University Website</a></p>
+  </div>
+</body>
+</html>
