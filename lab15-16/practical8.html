@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portal</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; background: #f4f4f4; color: #222; }
+    nav { background: #b71c1c; position: sticky; top: 0; padding: 12px; text-align: center; }
+    nav a { color: #fff; margin: 0 14px; text-decoration: none; font-weight: bold; }
+    nav a:hover { text-decoration: underline; }
+    section { max-width: 800px; margin: 20px auto; background: #fff;
+              padding: 20px; border-radius: 8px; box-shadow: 0 1px 4px #aaa; }
+    h2 { color: #b71c1c; margin-top: 0; }
+    .btn { background: #b71c1c; color: #fff; border: none; padding: 10px 20px;
+           font-size: 16px; border-radius: 5px; cursor: pointer; }
+    .btn:hover { background: #8e0000; }
+    input, textarea { width: 100%; padding: 10px; margin: 6px 0 14px;
+                      border: 1px solid #999; border-radius: 4px; }
+    .msg { padding: 10px; border-radius: 4px; display: none; }
+    .ok { background: #d4edda; color: #155724; }
+    .err { background: #f8d7da; color: #721c24; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#notices">Notices</a>
+    <a href="#results">Results</a>
+    <a href="#feedback">Feedback</a>
+  </nav>
+ 
+  <section id="home">
+    <h2>Welcome, Student!</h2>
+    <p>Access your notices, results and give feedback from one place.</p>
+    <button class="btn" onclick="alert('Profile opened')">View Profile</button>
+  </section>
+ 
+  <section id="notices">
+    <h2>Notices</h2>
+    <ul>
+      <li>Mid-semester exams start from 10 November.</li>
+      <li>Last date for fee submission: 5 November.</li>
+    </ul>
+  </section>
+ 
+  <section id="results">
+    <h2>Results</h2>
+    <p>Semester 1 results will be declared soon.</p>
+  </section>
+ 
+  <section id="feedback">
+    <h2>Feedback Form</h2>
+    <form id="fbForm" onsubmit="return sendFeedback(event)">
+      <label for="fn">Name</label>
+      <input type="text" id="fn">
+      <label for="fm">Your feedback</label>
+      <textarea id="fm" rows="4"></textarea>
+      <button type="submit" class="btn">Submit Feedback</button>
+    </form>
+    <p id="msg" class="msg"></p>
+  </section>
+ 
+  <script>
+    function sendFeedback(e) {
+      e.preventDefault();
+      var name = document.getElementById("fn").value.trim();
+      var text = document.getElementById("fm").value.trim();
+      var m = document.getElementById("msg");
+      m.style.display = "block";
+      if (name === "" || text === "") {
+        m.className = "msg err";
+        m.textContent = "Please fill in all the fields.";
+      } else {
+        m.className = "msg ok";
+        m.textContent = "Thank you, " + name + "! Your feedback was submitted.";
+        document.getElementById("fbForm").reset();
+      }
+      return false;
+    }
+  </script>
+</body>
+</html>
