@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible Student Portal</title>
+  <style>
+    body { font-family: Arial, sans-serif; font-size: 18px; line-height: 1.6;
+           color: #111; background: #fff; margin: 0; }
+    .skip { position: absolute; left: -999px; }
+    .skip:focus { left: 10px; top: 10px; background: #ff0; padding: 8px; }
+    header, main, footer { padding: 15px 25px; }
+    header { background: #7f0000; color: #fff; }
+    nav a { color: #fff; margin-right: 18px; }
+    a:focus, button:focus, input:focus, select:focus, textarea:focus {
+      outline: 3px solid #0057d8; outline-offset: 2px; }
+    fieldset { margin-bottom: 15px; }
+    input, select, textarea { font-size: 18px; padding: 6px; }
+    button { font-size: 18px; padding: 10px 22px; background: #7f0000;
+             color: #fff; border: 2px solid #000; }
+    footer { background: #eee; }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+ 
+  <header>
+    <h1>Chitkara Student Portal</h1>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#contact">Contact Form</a>
+    </nav>
+  </header>
+ 
+  <main id="main">
+    <section id="about" aria-labelledby="abt">
+      <h2 id="abt">About the College</h2>
+      <p>Our campus provides modern classrooms and laboratories.</p>
+      <figure>
+        <img src="campus.jpg" alt="Front view of the college campus with a
+             large building and green lawn" width="400">
+        <figcaption>The main campus building</figcaption>
+      </figure>
+    </section>
+ 
+    <section id="contact" aria-labelledby="cnt">
+      <h2 id="cnt">Contact Form</h2>
+      <p>Fields marked with * are required.</p>
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Personal Details</legend>
+          <label for="nm">Full name *</label><br>
+          <input type="text" id="nm" name="nm" required aria-required="true"><br>
+ 
+          <label for="em">Email address *</label><br>
+          <input type="email" id="em" name="em" required aria-required="true"
+                 aria-describedby="emhelp"><br>
+          <small id="emhelp">Example: name@example.com</small><br>
+ 
+          <label for="dept">Department</label><br>
+          <select id="dept" name="dept">
+            <option>Computer Science</option>
+            <option>Electronics</option>
+            <option>Mechanical</option>
+          </select>
+        </fieldset>
+ 
+        <fieldset>
+          <legend>Preferred contact method</legend>
+          <input type="radio" id="c1" name="cm" value="email" checked>
+          <label for="c1">Email</label>
+          <input type="radio" id="c2" name="cm" value="phone">
+          <label for="c2">Phone</label>
+        </fieldset>
+ 
+        <label for="ms">Message</label><br>
+        <textarea id="ms" name="ms" rows="4" cols="40"></textarea><br><br>
+ 
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+ 
+  <footer>
+    <p>&copy; 2026 Chitkara University. All rights reserved.</p>
+  </footer>
+</body>
+</html>
